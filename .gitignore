@@ -6,9 +6,10 @@
 !chug.sh
 !clean_timetracker_staging.zsh
 !do_process.sh
-images
+!images
 !INSTALL_Linux.md
 !INSTALL_macOS.md
+!LICENSE
 !month-pack.sh
 !README.md
 !rust
@@ -17,5 +18,6 @@ images
 !timetracker.py
 !timetracker-sections.pl
 !timetracker.vim
+!.vimrc
 !vim
 !year-pack.sh
